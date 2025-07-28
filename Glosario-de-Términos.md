@@ -2,48 +2,39 @@
 
 ## Roles
 
-* **Gestor de Cobranzas**
-  Persona encargada de contactar a los clientes con cartera vencida, hacer seguimiento a los pagos, generar acuerdos y registrar gestiones en la plataforma.
+* **Supervisor de Cartera**  
+  Encargado de supervisar a los gestores de cobranza, monitorear la efectividad de las gestiones realizadas y asegurar el cumplimiento de metas de recuperación.
 
-* **Analista de Finanzas**
-  Profesional que analiza el estado de la cartera, revisa indicadores financieros, genera reportes y toma decisiones de priorización de cobranza.
+* **Cliente Final**  
+  Persona natural que accede a productos financieros o arriendos y que es contactada por el sistema de cobranza para gestionar pagos o acuerdos.
 
-* **Administrador del Sistema**
-  Usuario con permisos avanzados en la plataforma. Gestiona usuarios, permisos, parámetros del sistema y configuraciones generales.
-
-* **Cliente / Arrendatario**
-  Persona natural o jurídica que tiene obligaciones de pago con la inmobiliaria, ya sea por concepto de arriendo, administración u otros.
-
-* **Ejecutivo Comercial**
-  Usuario que puede visualizar el estado de cartera de sus clientes asignados y colaborar con el gestor de cobranzas.
+* **Equipo de Tecnología / Producto**  
+  Encargados del desarrollo, mantenimiento y evolución de la WebApp de cobranza.
 
 ---
 
 ## Conceptos Financieros y de Cobranza
 
-* **Cartera**
-  Conjunto de obligaciones de pago (cuotas, facturas, arriendos, etc.) que los clientes tienen con la inmobiliaria.
+* **Cobro Preventivo**  
+  Estrategia enfocada en contactar al cliente antes del vencimiento de la obligación, a través de recordatorios o alertas, para evitar la mora.
 
-* **Cartera Vencida**
-  Obligaciones que no han sido pagadas en la fecha acordada. Son foco principal del área de cobranzas.
+* **Cobro Reactivo**  
+  Acción de cobrar una obligación solo después de que ha vencido. Es menos efectiva y más costosa.
 
-* **Cartera Corriente**
-  Obligaciones que aún están dentro del plazo de vencimiento.
+* **Sistema Predictivo de Mora**  
+  Herramienta que, con base en datos históricos (pagos, compromisos, comportamiento), estima el riesgo de mora futura y ayuda a priorizar gestiones.
 
-* **Mora**
-  Estado de una obligación que ha superado su fecha de pago. Se mide en días y puede acumular intereses.
+* **Agenda Inteligente de Cobros**  
+  Organización automática de las tareas diarias del gestor según urgencia, historial del cliente, monto, promesas de pago y riesgos.
 
-* **Intereses de Mora**
-  Valor adicional que se cobra al cliente por el incumplimiento en los pagos.
+* **Canales de Comunicación Integrados**  
+  Medios (WhatsApp, SMS, Email) que se usan desde la misma plataforma para gestionar cobros y dejar trazabilidad.
 
-* **Acuerdo de Pago**
-  Compromiso formal entre la inmobiliaria y el cliente para el pago de la deuda en cuotas o fechas específicas.
+* **Trazabilidad de Gestión**  
+  Registro cronológico y centralizado de todas las acciones realizadas con cada cliente (llamadas, mensajes, acuerdos, etc.).
 
-* **Gestión de Cobro**
-  Registro de cada intento o contacto realizado con el cliente para solicitar el pago (llamada, email, visita, etc.).
-
-* **Promesa de Pago**
-  Compromiso verbal o escrito del cliente de pagar en una fecha determinada.
+* **Duplicidad de Gestión**  
+  Problema que ocurre cuando múltiples gestores contactan al mismo cliente sin saberlo, generando molestia y pérdida de tiempo.
 
 ---
 
@@ -71,5 +62,18 @@
 
 ## Términos Técnicos
 
-* **Base de Datos de Clientes**
-  Conjunto estructurado de información sobre clientes, contratos, pagos y gestiones.
+* **Detección Temprana de Riesgo**  
+  Algoritmo que identifica clientes que podrían entrar en mora y activa alertas o tareas para gestión inmediata.
+
+* **Centralización de Datos**  
+  Eliminación de archivos Excel individuales en favor de una única plataforma con información consolidada, actualizada y trazable.
+
+* **Gestión Multicanal desde la WebApp**  
+  Posibilidad de enviar mensajes de WhatsApp, SMS y correos electrónicos directamente desde la plataforma.
+
+* **Indicadores de Recuperación**  
+  Métricas automáticas como porcentaje de recuperación mensual, cantidad de contactos efectivos y cumplimiento de promesas de pago.
+
+* **Segmentación de Clientes**  
+  Agrupación de clientes según su riesgo, historial, zona geográfica o tipo de producto para estrategias de cobranza más efectivas.
+
