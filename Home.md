@@ -1,1 +1,1 @@
-Welcome to the PrevMora wiki!
+!Bienvenido a la Wiki de PrevMora¡
