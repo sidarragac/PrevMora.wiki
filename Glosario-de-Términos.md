@@ -1,5 +1,3 @@
-# Glosario de Términos
-
 ## Roles
 
 * **Supervisor de Cartera**  
