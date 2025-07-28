@@ -36,7 +36,7 @@
 
 ---
 
-## Funcionalidades de la WebApp
+## Funcionalidades
 
 * **Dashboard de Cartera**
   Vista general del estado de la cartera (total vencida, corriente, recuperada, etc.), con gráficos y KPIs.
