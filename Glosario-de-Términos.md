@@ -1,6 +1,6 @@
-# 📘 Glosario de Términos
+# Glosario de Términos
 
-## 🧑‍💼 Roles
+## Roles
 
 * **Gestor de Cobranzas**
   Persona encargada de contactar a los clientes con cartera vencida, hacer seguimiento a los pagos, generar acuerdos y registrar gestiones en la plataforma.
@@ -19,7 +19,7 @@
 
 ---
 
-## 💰 Conceptos Financieros y de Cobranza
+## Conceptos Financieros y de Cobranza
 
 * **Cartera**
   Conjunto de obligaciones de pago (cuotas, facturas, arriendos, etc.) que los clientes tienen con la inmobiliaria.
@@ -47,7 +47,7 @@
 
 ---
 
-## 🧾 Funcionalidades de la WebApp
+## Funcionalidades de la WebApp
 
 * **Dashboard de Cartera**
   Vista general del estado de la cartera (total vencida, corriente, recuperada, etc.), con gráficos y KPIs.
@@ -75,7 +75,7 @@
 
 ---
 
-## 🛠️ Términos Técnicos
+## Términos Técnicos
 
 * **Base de Datos de Clientes**
   Conjunto estructurado de información sobre clientes, contratos, pagos y gestiones.
