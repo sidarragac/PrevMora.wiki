@@ -61,17 +61,11 @@
 * **Automatización de Cobros**
   Envío automático de correos, mensajes SMS o WhatsApp a clientes con obligaciones vencidas.
 
-* **Carga de Obligaciones**
-  Módulo para subir masivamente facturas o cuotas desde el sistema contable de la inmobiliaria.
-
 * **Reporte de Recuperación**
   Informe que muestra el porcentaje de cartera recuperada en un período determinado.
 
 * **Historial de Pagos**
   Detalle cronológico de todos los pagos realizados por el cliente.
-
-* **Bloqueo Preventivo**
-  Restricción temporal de servicios (por ejemplo, renovación de contrato) en caso de mora prolongada.
 
 ---
 
