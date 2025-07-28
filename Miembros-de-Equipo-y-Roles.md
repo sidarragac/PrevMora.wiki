@@ -19,7 +19,7 @@ El equipo de desarrollo de PrevMora está compuesto por cinco estudiantes de la 
             Analista / Scrum Master
         </td>
         <td>
-            [jcvillac@eafit.edu.co](mailto:jcvillac@eafit.edu.co)
+            <a href="mailto:jcvillac@eafit.edu.co">jcvillac@eafit.edu.co</a>
         </td>
     </tr>
     <tr>
@@ -30,7 +30,7 @@ El equipo de desarrollo de PrevMora está compuesto por cinco estudiantes de la 
             Jefe de Producto / Diseñador de Producto
         </td>
         <td>
-            [mgomezp17@eafit.edu.co](mailto:mgomezp17@eafit.edu.co)
+            <a href="mailto:mgomezp17@eafit.edu.co">mgomezp17@eafit.edu.co</a>
         </td>
     </tr>
     <tr>
@@ -41,7 +41,7 @@ El equipo de desarrollo de PrevMora está compuesto por cinco estudiantes de la 
             Arquitecto
         </td>
         <td>
-            [sidarragac@eafit.edu.co](mailto:sidarragac@eafit.edu.co)
+            <a href="mailto:sidarragac@eafit.edu.co">sidarragac@eafit.edu.co</a>
         </td>
     </tr>
     <tr>
@@ -52,7 +52,7 @@ El equipo de desarrollo de PrevMora está compuesto por cinco estudiantes de la 
             Tester
         </td>
         <td>
-            [jevalencib@eafit.edu.co](mailto:jevalencib@eafit.edu.co)
+            <a href="mailto:jevalencib@eafit.edu.co">jevalencib@eafit.edu.co</a>
         </td>
     </tr>
     <tr>
@@ -60,10 +60,10 @@ El equipo de desarrollo de PrevMora está compuesto por cinco estudiantes de la 
             Alejandro Rios Muñoz
         </td>
         <td>
-            Lider de Programación
+            Líder de Programación
         </td>
         <td>
-            [ariosm@eafit.edu.co](mailto:ariosm@eafit.edu.co)
+            <a href="mailto:ariosm@eafit.edu.co">ariosm@eafit.edu.co</a>
         </td>
     </tr>
 </table>
