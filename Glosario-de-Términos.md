@@ -1,4 +1,4 @@
-# 📘 Glosario de Términos – WebApp de Cobranza de Cartera Inmobiliaria
+# 📘 Glosario de Términos
 
 ## 🧑‍💼 Roles
 
