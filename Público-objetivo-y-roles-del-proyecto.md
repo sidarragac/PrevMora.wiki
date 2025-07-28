@@ -21,28 +21,20 @@ Interacción con el sistema:
 - Recepción de alertas automáticas sobre próximos vencimientos o compromisos de pago incumplidos.
 
 ### 2. Supervisores de Cartera / Analistas
-Rol: Monitorean y supervisan el trabajo de los gestores, analizan datos de cartera, para garantizar su correctitud.
+**Rol**: Monitorean y supervisan el trabajo de los gestores, analizan datos de cartera, para garantizar su idoneidad.
 
 Interacción con el sistema:
-
-Paneles de control con métricas de gestión y desempeño.
-
-Visualización de tendencias y análisis por cliente, zona o tipo de crédito.
-
-Configuración de reglas para alertas o priorización de contactos.
-
-Nivel técnico: Medio-Alto.
+- Visualización de la información financiera.
+- Capacidad para modificar datos en tiempo real.
 
 ### 3. Clientes Finales
-Rol: Son los beneficiarios de los microcréditos y quienes reciben la comunicación de parte del sistema.
+**Rol**: Son los beneficiarios de los microcréditos y quienes reciben la comunicación de parte del sistema.
 
 Interacción con el sistema:
 
-Recepción de recordatorios automáticos vía SMS, WhatsApp o correo electrónico antes de la fecha de vencimiento.
+- Recepción de recordatorios automáticos vía SMS, WhatsApp o correo electrónico antes de la fecha de vencimiento.
+- Capacidad de realizar pagos en la plataforma.
 
-Confirmación de compromisos de pago (por ejemplo, vía respuestas a mensajes).
-
-Nivel técnico: Bajo a medio (uso de celular, WhatsApp, SMS).
 
 ### # 4. Área Financiera / Dirección
 Rol: Define indicadores clave, políticas de cobranza y evalúa el impacto financiero de la recuperación de cartera.
