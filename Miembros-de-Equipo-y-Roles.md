@@ -1,4 +1,4 @@
-PrevMora's development team is composed of five students from the EAFIT University. These are:
+El equipo de desarrollo de PrevMora está compuesto por cinco estudiantes de la Universidad EAFIT. Estos son:
 <table>
     <tr>
         <th>
