@@ -1,13 +1,19 @@
 ## Roles
 
+* **Gestor de Cobranzas**  
+  Persona responsable de contactar a los clientes con cartera vencida o en riesgo de mora. Registra gestiones, realiza acuerdos de pago y realiza seguimiento hasta la recuperación total o parcial de la deuda.
+
+* **Analista de Cartera**  
+  Profesional encargado de analizar el comportamiento de la cartera, segmentar clientes por riesgo, identificar patrones de mora, generar reportes y brindar soporte analítico para tomar decisiones estratégicas de cobranza.
+
 * **Supervisor de Cartera**  
-  Encargado de supervisar a los gestores de cobranza, monitorear la efectividad de las gestiones realizadas y asegurar el cumplimiento de metas de recuperación.
+  Encargado de supervisar al equipo de gestores, hacer seguimiento al cumplimiento de metas, asegurar la calidad de las gestiones y evaluar la efectividad de la estrategia de cobranza.
 
-* **Cliente Final**  
-  Persona natural que accede a productos financieros o arriendos y que es contactada por el sistema de cobranza para gestionar pagos o acuerdos.
+* **Administrador del Sistema**  
+  Usuario con acceso a configuraciones avanzadas de la WebApp. Administra roles, permisos, flujos de trabajo, integraciones y mantenimiento del sistema.
 
-* **Equipo de Tecnología / Producto**  
-  Encargados del desarrollo, mantenimiento y evolución de la WebApp de cobranza.
+* **Cliente / Arrendatario / Deudor**  
+  Persona natural o jurídica con obligaciones financieras activas con la inmobiliaria (arriendos, cuotas de crédito, etc.), y que puede entrar en mora si no cumple con los pagos.
 
 ---
 
