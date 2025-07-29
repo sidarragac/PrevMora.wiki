@@ -2,6 +2,8 @@
 
 Una entidad de microcréditos presta servicios financieros a trabajadores informales y microempresarios en zonas urbanas y rurales, con una cartera activa de 4.000 créditos y una morosidad significativa (más de 300 créditos en mora mensual). Actualmente, los procesos de cobranza son manuales, desorganizados y reactivos, lo que disminuye la eficacia en la recuperación de cartera.
 
+---
+
 # Público objetivo:
 El sistema a desarrollar está orientado principalmente a mejorar los procesos internos de gestión de cobranza preventiva dentro de la entidad financiera, impactando directamente a:
 
@@ -9,6 +11,8 @@ El sistema a desarrollar está orientado principalmente a mejorar los procesos i
 - Analistas de cartera
 - Supervisores
 - Clientes finales
+
+---
 
 # Personas que interactuarán con el sistema
 ### 1. Gestores de Cobranza
@@ -24,7 +28,7 @@ Interacción con el sistema:
 **Rol**: Monitorean y supervisan el trabajo de los gestores, analizan datos de cartera, para garantizar su idoneidad.
 
 Interacción con el sistema:
-- Visualización de la información financiera.
+- Visualización de la información financiera (creditos, con su estado e historial de pagos).
 - Capacidad para modificar datos en tiempo real.
 
 ### 3. Clientes Finales
@@ -34,16 +38,12 @@ Interacción con el sistema:
 
 - Recepción de recordatorios automáticos vía SMS, WhatsApp o correo electrónico antes de la fecha de vencimiento.
 - Capacidad de realizar pagos en la plataforma.
+- Visualización del historial y plan de pagos.  
 
 
-### # 4. Área Financiera / Dirección
-Rol: Define indicadores clave, políticas de cobranza y evalúa el impacto financiero de la recuperación de cartera.
+### 4. Supervisor
+**Rol**: Encargado de supervisar al equipo de gestores y hacer seguimiento al cumplimiento de metas.
 
 Interacción con el sistema:
-
-Acceso a reportes consolidados y análisis de reducción de morosidad.
-
-Validación de mejoras en la eficiencia y efectividad del proceso.
-
-Nivel técnico: Medio.
-
+- Acceso a reportes consolidados y análisis de reducción de morosidad.
+- Validación de mejoras en la eficiencia y efectividad del proceso.
