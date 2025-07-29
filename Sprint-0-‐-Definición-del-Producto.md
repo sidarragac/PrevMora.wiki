@@ -5,7 +5,7 @@
   * [1.3 Público objetivo y contexto](#13-público-objetivo-y-contexto)
   * [1.4 Descripción del proceso de interacción](#14-descripción-del-proceso-de-interacción)
   * [1.5 Glosario de términos](#15-glosario-de-términos)
-- [2. Definitive verbal model](#2-definitive-verbal-model)
+- [2. Determinación de necesidades](#2-determinación-de-necesidades)
   * [2.1 Project Overview](#21-project-verview)
   * [2.2 Project Scope](#22-project-scope)
   * [2.3 Involved Actors](#23-involved-actors)
@@ -165,3 +165,22 @@ Interacción con el sistema:
 * **Segmentación de Clientes**  
   Agrupación de clientes según su riesgo, historial, zona geográfica o tipo de producto para estrategias de cobranza más efectivas.
 
+## 2. Determinación de necesidades
+### 2.1 Requisitos Funcionales
+### 2.2 Exploración de antecedentes
+
+## 3. User Story Mapping y Backlog del Producto
+### 3.1 Story Mapping
+### 3.2 Backlog
+### 3.3 Sprint 1 Planning
+
+## 4. Diseño de la Arquitectura
+### 4.1 Alcance
+### 4.2 Dimensiones del sistema y Requisitos no funcionales 
+### 4.3 Modelado del dominio
+### 4.4 Descripción de los componentes
+### 4.5 Diagrama de componentes del sistema
+
+## 5. Diseño de Interfaces
+### 5.1 Prototipo
+### 5.2 Prueba de Prototipo
