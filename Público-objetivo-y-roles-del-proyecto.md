@@ -24,7 +24,7 @@ Interacción con el sistema:
 - Registro de contactos realizados (canal, fecha, hora, resultado).
 - Recepción de alertas automáticas sobre próximos vencimientos o compromisos de pago incumplidos.
 
-### 2. Supervisores de Cartera / Analistas
+### 2. Analistas de Cartera
 **Rol**: Monitorean y supervisan el trabajo de los gestores, analizan datos de cartera, para garantizar su idoneidad.
 
 Interacción con el sistema:
