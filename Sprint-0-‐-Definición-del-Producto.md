@@ -1,5 +1,6 @@
 ## Tabla de Contenidos
 - [1. Generalidades del Proyecto](#1-generalidades-del-proyecto)
+  * [1.1 Descripción del problema y su solución software](#11-descripción-del-problema-y-su-solución-software)
 - [2. Definitive verbal model](#2-definitive-verbal-model)
   * [2.1 Project Overview](#21-project-verview)
   * [2.2 Project Scope](#22-project-scope)
@@ -11,3 +12,4 @@
 ---
 
 ## 1. Generalidades del Proyecto
+### 1.1 Descripción del problema y su solución software
