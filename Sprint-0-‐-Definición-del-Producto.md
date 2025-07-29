@@ -15,3 +15,11 @@
 ## 1. Generalidades del Proyecto
 ### 1.1 Descripción del problema y su solución software
 ### 1.2 Personas y roles del proyecto
+
+| Nombre                              | Rol                                     | Correo Electrónico                  |
+|-------------------------------------|------------------------------------------|-------------------------------------|
+| Juan Camilo Villa Correa           | Analista / Scrum Master                 | [jcvillac@eafit.edu.co](mailto:jcvillac@eafit.edu.co) |
+| Marco Gómez Patiño                 | Jefe de Producto / Diseñador de Producto | [mgomezp17@eafit.edu.co](mailto:mgomezp17@eafit.edu.co) |
+| Santiago Idárraga Ceballos         | Arquitecto                              | [sidarragac@eafit.edu.co](mailto:sidarragac@eafit.edu.co) |
+| Julian Estiven Valencia Bolaños    | Tester                                  | [jevalencib@eafit.edu.co](mailto:jevalencib@eafit.edu.co) |
+| Alejandro Rios Muñoz               | Líder de Programación                   | [ariosm@eafit.edu.co](mailto:ariosm@eafit.edu.co) |
