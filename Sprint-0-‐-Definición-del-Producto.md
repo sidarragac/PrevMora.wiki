@@ -43,7 +43,7 @@ El sistema a desarrollar está orientado principalmente a mejorar los procesos i
 - Clientes finales
 
 #### Personas que interactuarán con el sistema
-#### 1. Gestores de Cobranza
+##### 1. Gestores de Cobranza
 
 **Rol**: Ejecutan las llamadas de cobro y seguimiento a clientes en mora.
 
@@ -76,7 +76,7 @@ Interacción con el sistema:
 - Acceso a reportes consolidados y análisis de reducción de morosidad.
 - Validación de mejoras en la eficiencia y efectividad del proceso.
 
-<img width="3840" height="960" alt="Mermaid Chart - Create complex, visual diagrams with text  A smarter way of creating diagrams -2025-07-29-021539" src="https://github.com/user-attachments/assets/6a7d7c6f-7158-4b59-81bd-128119a01d5b" />
+<img width="3840" src="https://github.com/user-attachments/assets/6a7d7c6f-7158-4b59-81bd-128119a01d5b" />
 
 ### 1.4 Descripción del proceso de interacción
 
