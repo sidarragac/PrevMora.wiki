@@ -35,11 +35,12 @@ Para abordar estos retos, proponemos desarrollar una plataforma web de gestión 
 
 | Nombre                              | Rol                                     | Correo Electrónico                  |
 |-------------------------------------|------------------------------------------|-------------------------------------|
-| Alejandro Rios Muñoz               | Analista / Scrum Master                 | [jcvillac@eafit.edu.co](mailto:jcvillac@eafit.edu.co) |
+| Juan Camilo Villa Correa               | Analista / Scrum Master                 | [jcvillac@eafit.edu.co](mailto:jcvillac@eafit.edu.co) |
 | Marco Gómez Patiño                 | Jefe de Producto / Diseñador de Producto | [mgomezp17@eafit.edu.co](mailto:mgomezp17@eafit.edu.co) |
 | Santiago Idárraga Ceballos         | Arquitecto                              | [sidarragac@eafit.edu.co](mailto:sidarragac@eafit.edu.co) |
-| Julian Estiven Valencia Bolaños    | Líder de Programación                   | [jevalencib@eafit.edu.co](mailto:jevalencib@eafit.edu.co) |
-| Juan Camilo Villa Correa           | Tester                                  | [jcvillac@eafit.edu.co](mailto:jcvillac@eafit.edu.co) |
+| Julian Estiven Valencia Bolaños    | DevOps                                  | [jevalencib@eafit.edu.co](mailto:jevalencib@eafit.edu.co) |
+| Alejandro Ríos Muñoz               | Líder de Programación                   | [ariosm@eafit.edu.co](mailto:ariosm@eafit.edu.co) |
+| Santiago Rodriguez Mojica          | Tester                                  | [srodrigu24@eafit.edu.co](mailto:srodrigu24@eafit.edu.co) |
 
 ### 1.3 Público objetivo y contexto
 
