@@ -52,7 +52,6 @@ El sistema a desarrollar está orientado principalmente a mejorar los procesos i
 
 - Gestores de cobranza
 - Analistas de cartera
-- Supervisores
 - Clientes finales
 
 #### Personas que interactuarán con el sistema
@@ -95,13 +94,10 @@ Interacción con el sistema:
 * **Analista de Cartera**  
   Profesional encargado de analizar el comportamiento de la cartera, segmentar clientes por riesgo, identificar patrones de mora, generar reportes y brindar soporte analítico para tomar decisiones estratégicas de cobranza.
 
-* **Supervisor de Cartera**  
-  Encargado de supervisar al equipo de gestores, hacer seguimiento al cumplimiento de metas, asegurar la calidad de las gestiones y evaluar la efectividad de la estrategia de cobranza.
-
 * **Administrador del Sistema**  
   Usuario con acceso a configuraciones avanzadas de la WebApp. Administra roles, permisos, flujos de trabajo, integraciones y mantenimiento del sistema.
 
-* **Cliente / Arrendatario / Deudor**  
+* **Cliente / Deudor**  
   Persona natural o jurídica con obligaciones financieras activas con la inmobiliaria (arriendos, cuotas de crédito, etc.), y que puede entrar en mora si no cumple con los pagos.
 
 ---
