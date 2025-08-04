@@ -81,14 +81,6 @@ Interacción con el sistema:
 - Capacidad de realizar pagos en la plataforma.
 - Visualización del historial y plan de pagos.  
 
-
-##### 4. Supervisor
-**Rol**: Encargado de supervisar al equipo de gestores y hacer seguimiento al cumplimiento de metas.
-
-Interacción con el sistema:
-- Acceso a reportes consolidados y análisis de reducción de morosidad.
-- Validación de mejoras en la eficiencia y efectividad del proceso.
-
 <img width="3840" src="https://github.com/user-attachments/assets/6a7d7c6f-7158-4b59-81bd-128119a01d5b" />
 
 ### 1.4 Descripción del proceso de interacción
