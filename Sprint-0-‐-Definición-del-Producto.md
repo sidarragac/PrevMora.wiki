@@ -170,14 +170,30 @@ Interacción con el sistema:
 * **Segmentación de Clientes**  
   Agrupación de clientes según su riesgo, historial, zona geográfica o tipo de producto para estrategias de cobranza más efectivas.
 
+---
+
 ## 2. Determinación de necesidades
 ### 2.1 Requisitos Funcionales
 ### 2.2 Exploración de antecedentes
 
+---
+
 ## 3. User Story Mapping y Backlog del Producto
 ### 3.1 Story Mapping
+[![StoryMapping](https://github.com/user-attachments/assets/0d1d6380-221c-4726-885f-1c953ede8230)]()
 ### 3.2 Backlog
-### 3.3 Sprint 1 Planning
+[![Backlog](https://github.com/user-attachments/assets/94f13440-23cc-48c0-8458-5a542bce0352)](https://github.com/users/sidarragac/projects/7)
+[![Sprint1](https://github.com/user-attachments/assets/b02b85e2-9274-469a-928d-1dac3b9b7b44)](https://github.com/users/sidarragac/projects/7)
+### 3.3 Sprint 1
+Historia de Usuario | Responsable | Tamaño
+-- | -- | --
+HU01 - Centralización de Créditos | Marco Gomez y Santiago Mojica | L
+HU02 - Filtrado personalizado de cuentas | Alejandro Rios y Santiago Idarraga| S
+HU03 - Envío de Recordatorios Automáticos | Julian Valencia| L
+HU04 - Registro de Interacciones | Alejandro Rios y Camilo Villa| M
+HUNF14 - Confiabilidad | Julian Valencia | M
+HUNF17 - Escalabilidad | Santiago Idarraga | M
+---
 
 ## 4. Diseño de la Arquitectura
 ### 4.1 Alcance
