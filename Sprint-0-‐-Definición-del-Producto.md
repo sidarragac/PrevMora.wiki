@@ -221,6 +221,24 @@ graph TD
 
 ## 2. Determinación de necesidades
 ### 2.1 Requisitos Funcionales
+
+| Sesión                             | Sesión # 1 Fecha: 28/7/2025 |
+|------------------------------------|----------------------------|
+| **Descripción técnica usada**      | Entrevista: Nos reunimos con el Product Owner para hacerle preguntas y aclarar dudas respecto a el contexto del problema. |
+| **Registro (Evidencia)**           | Grabación y capturas de la reunión así como el material compartido con nosotros por el Product Owner. |
+| **Conflictos presentados**         | Incertidumbre al no tener órdenes específicas de lo que se quiere en la solución, la dinámica implicaba que nosotros ideáramos un mecanismo para mejorar el proceso manual actual. |
+| **Tema tratado en la sesión**      | Contextualización del proceso a automatizar y mejorar, así como trasfondo del sistema de pagos y registro de la información |
+| **Implicados en la sesión**        | Miembros del equipo (Alejandro Ríos, Juan Camilo Villa, Julian Valencia, Marco Gomez, Santiago Idarraga) |
+
+---
+
+| Sesión                             | Sesión # 2 Fecha: 3/8/2025 |
+|------------------------------------|----------------------------|
+| **Descripción técnica usada**      | Reunión: Se reúne el equipo de trabajo para hacer una retrospectiva con toda la información que tenemos y empezar a planear detalles del proyecto. |
+| **Registro (Evidencia)**           | Grabación y capturas de la reunión. |
+| **Conflictos presentados**         | Interpretación de las tareas a presentar en el sprint 0 y planificación en varios aspectos para el desarrollo del proyecto. |
+| **Tema tratado en la sesión**      | Antecedentes de aplicativos similares, posibilidades de arquitectura, posibilidades de tecnologías, asignación de issues, establecimiento de identidad del equipo y proyecto, temas a consultar próximamente. |
+| **Implicados en la sesión**        | Miembros del equipo (Alejandro Ríos, Juan Camilo Villa, Julian Valencia, Marco Gomez, Santiago Idarraga, Santiago Rodriguez) |
 ### 2.2 Exploración de antecedentes
 
 ---
@@ -269,7 +287,20 @@ graph TD
 
 ## 4. Diseño de la Arquitectura
 ### 4.1 Alcance
-### 4.2 Dimensiones del sistema y Requisitos no funcionales
+**Problemática actual**: La carga manual de datos genera alto consumo de tiempo y riesgo de imprecisiones (riesgo operativo). La falta de análisis automatizado limita la toma de decisiones basada en información histórica.
+
+**Alcance del MVP**: Desarrollar las funcionalidades core para centralizar y automatizar los procesos básicos de gestión de cobranza preventiva mediante una plataforma web que incluye:
+
+- **Carga automática de datos** - Procesamiento automático de archivos Excel
+- **Filtros personalizados** - Segmentación de créditos mediante criterios específicos
+- **Recordatorios automáticos** - Envío programado de alertas de pago
+- **Registro de interacciones** - Trazabilidad completa de contactos con clientes
+- **Gestión en tiempo real** - Visualización y actualización inmediata de datos
+
+
+### 4.2 Dimensiones del sistema y Requisitos no funcionales.
+
+
 
 #### Tiempos esperados, usuarios, peticiones y dimensiones del sistema
 
