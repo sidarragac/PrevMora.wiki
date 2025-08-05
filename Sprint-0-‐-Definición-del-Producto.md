@@ -33,6 +33,8 @@ Para abordar estos retos, proponemos desarrollar una plataforma web de gestión 
 
 ### 1.2 Personas y roles del proyecto
 
+<div align="center">
+
 | Nombre                              | Rol                                     | Correo Electrónico                  |
 |-------------------------------------|------------------------------------------|-------------------------------------|
 | Juan Camilo Villa Correa               | Analista / Scrum Master                 | [jcvillac@eafit.edu.co](mailto:jcvillac@eafit.edu.co) |
@@ -41,6 +43,8 @@ Para abordar estos retos, proponemos desarrollar una plataforma web de gestión 
 | Julian Estiven Valencia Bolaños    | DevOps                                  | [jevalencib@eafit.edu.co](mailto:jevalencib@eafit.edu.co) |
 | Alejandro Ríos Muñoz               | Líder de Programación                   | [ariosm@eafit.edu.co](mailto:ariosm@eafit.edu.co) |
 | Santiago Rodriguez Mojica          | Tester                                  | [srodrigu24@eafit.edu.co](mailto:srodrigu24@eafit.edu.co) |
+
+</div>
 
 ### 1.3 Público objetivo y contexto
 
@@ -81,7 +85,50 @@ Interacción con el sistema:
 - Capacidad de realizar pagos en la plataforma.
 - Visualización del historial y plan de pagos.  
 
-<img width="3840" src="https://github.com/user-attachments/assets/6a7d7c6f-7158-4b59-81bd-128119a01d5b" />
+```mermaid
+graph TD
+    %% Actores principales
+    GC[Gestores de Cobranza]
+    AC[Analistas de Cartera]
+    CF[Clientes Finales]
+    
+    %% Sistema central
+    SGP{Sistema de Gestión Preventiva de Cobros}
+    
+    %% Servicios externos
+    SMS[SMS / WhatsApp / Email]
+    PP[Pasarela de Pago]
+    
+    %% Interacciones Gestores de Cobranza
+    GC --> |Visualiza y modifica clientes en riesgo| SGP
+    GC --> |Registra contactos a clientes| SGP
+
+    %%SGP --> |Envía alertas de vencimiento<br/>Compromisos incumplidos| GC
+    
+    %% Interacciones Analistas de Cartera
+    AC --> |Visualiza y modifica créditos| SGP
+    SGP --> |Solicita reportes y KPIs| AC
+    
+    %% Interacciones Clientes Finales
+    SGP --> |Envía recordatorios<br/>automáticos| SMS
+    SMS --> |Entrega alertas de pago| CF
+    SGP --> |Muestra historial y<br/>plan de pagos| CF
+    CF --> |Realiza pagos| PP
+    PP --> |Descarga comprobantes| SGP
+    
+    %% Estilos
+    classDef gestores fill:#e1f5fe,stroke:#01579b,stroke-width:2px
+    classDef analistas fill:#f3e5f5,stroke:#4a148c,stroke-width:2px
+    classDef clientes fill:#e8f5e8,stroke:#1b5e20,stroke-width:2px
+    classDef sistema fill:#fff3e0,stroke:#e65100,stroke-width:3px
+    classDef externo fill:#fce4ec,stroke:#880e4f,stroke-width:2px
+    
+    class GC gestores
+    class AC analistas
+    class CF clientes
+    class SGP sistema
+    class SMS,PP externo
+```
 
 ### 1.4 Descripción del proceso de interacción
 
@@ -222,10 +269,103 @@ Interacción con el sistema:
 
 ## 4. Diseño de la Arquitectura
 ### 4.1 Alcance
-### 4.2 Dimensiones del sistema y Requisitos no funcionales 
+### 4.2 Dimensiones del sistema y Requisitos no funcionales
+
+#### Tiempos esperados, usuarios, peticiones y dimensiones del sistema
+
+El sistema está destinado a una entidad de microcréditos que atiende actualmente a 4.000 clientes con créditos activos, ubicados tanto en zonas urbanas como rurales. Actualmente se realizan más de 300 llamadas de cobro diarias por parte de un equipo de 12 gestores de cobranza. A partir de esto, se define que el sistema debe poder manejar:
+
+- **Cantidad de usuarios esperados**:
+  - Usuarios concurrentes: hasta 12 (gestores y supervisores)
+  - Usuarios totales del sistema: entre 20 y 30 incluyendo administradores y analistas
+- **Solicitudes al sistema por segundo**:
+  - Promedio estimado: entre 1 y 3 RPS (peticiones por segundo), especialmente en horarios de alta gestión
+  - Pico estimado: hasta 10 RPS durante eventos de consolidación o generación de reportes
+- **Volumen de datos**:
+  - Más de 4.000 registros de crédito activos
+  - Gestión de interacciones históricas de cobranza (trazabilidad de llamadas, mensajes y promesas de pago)
+  - Múltiples canales de contacto (SMS, WhatsApp, correo electrónico)
+
+#### Consideraciones de rendimiento
+
+- El sistema debe ofrecer una experiencia fluida, con tiempos de respuesta menores a 2 segundos para el 95% de las peticiones.
+- Debe soportar la ejecución simultánea de procesos como generación de alertas, envío de comunicaciones automáticas y actualización del estado de pagos.
+
+#### Requisitos No Funcionales
+
+##### HUNF14 - Confiabilidad
+
+**Descripción**:  
+Como usuario del sistema, quiero que la aplicación esté disponible el 90.0% del tiempo, para no experimentar interrupciones que afecten mi trabajo.
+
+**Criterios de Aceptación**:
+- El sistema debe estar desplegado con una arquitectura que garantice alta disponibilidad.
+- Debe monitorearse el uptime mensualmente y mantenerse ≥ 90.0%.
+- Deben existir alertas automáticas en caso de caída de servicios.
+- Se deben hacer pruebas de recuperación automática ante fallas.
+
+---
+
+##### HUNF17 - Escalabilidad
+
+**Descripción**:  
+Como arquitecto del sistema, quiero que los servicios del sistema se puedan escalar de forma independiente, para optimizar el uso de recursos y soportar crecimiento sin afectar la operación.
+
+**Criterios de Aceptación**:
+- Los servicios deben estar desacoplados (por ejemplo, usando microservicios o contenedores).
+- Se debe poder escalar individualmente al menos el servicio de autenticación, base de datos y frontend.
+- Deben existir pruebas de carga que verifiquen la escalabilidad individual.
+
+---
+
+##### HUNF14 - Mantenibilidad
+
+**Descripción**:  
+Como desarrollador, quiero que el código siga estándares de estilo y esté bien documentado, para facilitar su mantenimiento y entendimiento por parte de cualquier miembro del equipo.
+
+**Criterios de Aceptación**:
+- El código Python debe seguir la guía PEP8 y pasar flake8 sin errores.
+- El código TypeScript debe seguir ESLint con la configuración estándar del proyecto.
+- Todos los endpoints de la API deben estar documentados en Swagger.
+- Los nuevos commits no deben romper las reglas de linting ni la documentación.
+
+---
+
+##### HUNF12 - Portabilidad
+
+**Descripción**:  
+Como usuario móvil, quiero poder instalar la aplicación como una PWA en mi dispositivo, para poder acceder a ella fácilmente sin necesidad de abrir el navegador cada vez.
+
+**Criterios de Aceptación**:
+- La aplicación debe ser instalable en Windows, MacOS y Linux como PWA.
+- Debe funcionar sin conexión en al menos la página de inicio.
+
+---
+
+##### HUNF15 - Seguridad
+
+**Descripción**:  
+Como administrador del sistema, quiero que solo personal autorizado pueda acceder a información confidencial, para proteger la privacidad de los datos y cumplir con las normativas.
+
+**Criterios de Aceptación**:
+- Debe haber control de acceso basado en roles.
+- El acceso a endpoints con datos sensibles debe requerir autenticación y permisos específicos.
+- Las rutas protegidas deben devolver error 403 a usuarios sin autorización.
+
+---
+
+##### HUNF17 - Rendimiento
+
+**Descripción**:  
+Como usuario final, quiero que las solicitudes al sistema respondan en menos de 2 segundos, para tener una experiencia fluida incluso con muchos usuarios conectados.
+
+**Criterios de Aceptación**:
+- El tiempo de respuesta promedio en pruebas debe ser ≤ 2 segundos para el 95% de las peticiones.
+- El sistema debe soportar al menos 100 usuarios simultáneos sin degradación perceptible.
 ### 4.3 Modelado del dominio
 ### 4.4 Descripción de los componentes
 ### 4.5 Diagrama de componentes del sistema
+### 4.6 Diagrama entidad ralación
 
 ## 5. Diseño de Interfaces
 ### 5.1 Prototipo
