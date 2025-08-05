@@ -132,7 +132,7 @@ graph TD
 ```
 
 ### 1.4 Descripción del proceso de interacción
-- [** ** Diagrama de Proceso de Interacción ](https://www.canva.com/design/DAGvPbYOJz4/DDBquMMy8uRYCiSlwXdmmw/edit?utm_content=DAGvPbYOJz4&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
+- [** Diagrama de Proceso de Interacción **](https://www.canva.com/design/DAGvPbYOJz4/DDBquMMy8uRYCiSlwXdmmw/edit?utm_content=DAGvPbYOJz4&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
 
 
 
