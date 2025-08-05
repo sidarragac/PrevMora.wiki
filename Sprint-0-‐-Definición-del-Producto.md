@@ -15,9 +15,10 @@
 - [4. Diseño de la Arquitectura](#4-diseño-de-la-arquitectura)
   * [4.1 Alcance](#41-alcance)
   * [4.2 Dimensiones del sistema y Requisitos no funcionales](#42-dimensiones-del-sistema-y-requisitos-no-funcionales)
-  * [4.3 Modelado del dominio](#43-modelado-del-dominio)
-  * [4.4 Descripción de los componentes](#44-descripción-de-los-componentes)
+  * [4.3 Descripción de componentes del sistema](#43-descripción-de-componentes-del-sistema)
+  * [4.4 Diagrama de clases](#44-diagrama-de-clases)
   * [4.5 Diagrama de componentes del sistema](#45-diagrama-de-componentes-del-sistema)
+  * [4.6 Diagrama entidad relación](#46-diagrama-entidad-relación)
 - [5. Diseño de Interfaces](#5-diseño-de-interfaces)
   * [5.1 Prototipo](#51-prototipo)
   * [5.2 Prueba de Prototipo](#52-prueba-de-prototipo)
@@ -393,8 +394,8 @@ Como usuario final, quiero que las solicitudes al sistema respondan en menos de 
 **Criterios de Aceptación**:
 - El tiempo de respuesta promedio en pruebas debe ser ≤ 2 segundos para el 95% de las peticiones.
 - El sistema debe soportar al menos 100 usuarios simultáneos sin degradación perceptible.
-### 4.3 Modelado del dominio
-### 4.4 Descripción de los componentes
+### 4.3 Descripción de los componentes
+### 4.4 Diagrama de Clases
 ### 4.5 Diagrama de componentes del sistema
 ### 4.6 Diagrama entidad ralación
 
