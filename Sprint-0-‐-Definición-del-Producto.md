@@ -18,7 +18,7 @@
   * [4.3 Descripción de componentes del sistema](#43-descripción-de-componentes-del-sistema)
   * [4.4 Diagrama de clases](#44-diagrama-de-clases)
   * [4.5 Diagrama de componentes del sistema](#45-diagrama-de-componentes-del-sistema)
-  * [4.6 Diagrama entidad relación](#46-diagrama-entidad-relación)
+  * [4.6 Diagrama entidad ralación](#46-diagrama-entidad-relación)
 - [5. Diseño de Interfaces](#5-diseño-de-interfaces)
   * [5.1 Prototipo](#51-prototipo)
   * [5.2 Prueba de Prototipo](#52-prueba-de-prototipo)
