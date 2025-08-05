@@ -132,7 +132,7 @@ graph TD
 ```
 
 ### 1.4 Descripción del proceso de interacción
-<img width="2149" height="1081" alt="Copia de PrevMora" src="https://github.com/user-attachments/assets/7671c395-25d4-46aa-a69f-1a6ba88f9786" />
+[https://www.canva.com/design/DAGvPbYOJz4/DDBquMMy8uRYCiSlwXdmmw/edit?utm_content=DAGvPbYOJz4&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton](Diagrama)
 
 
 
