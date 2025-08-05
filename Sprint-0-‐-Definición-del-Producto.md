@@ -133,6 +133,7 @@ graph TD
 
 ### 1.4 Descripción del proceso de interacción
 
+
 ### 1.5 Glosario de términos
 
 #### Roles
