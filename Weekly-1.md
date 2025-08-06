@@ -1,6 +1,6 @@
 ### 2.1 Definición de Requisitos Funcionales
 
-| Sesión                             | Sesión # 1 Fecha: 28/7/2025 |
+| Sesión                             | Sesión # 1 Fecha: 02/8/2025 |
 |------------------------------------|----------------------------|
 | **Descripción técnica usada**      | Entrevista: Nos reunimos con el Product Owner para hacerle preguntas y aclarar dudas respecto a el contexto del problema. |
 | **Registro (Evidencia)**           | Grabación y capturas de la reunión así como el material compartido con nosotros por el Product Owner. |
