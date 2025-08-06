@@ -6,3 +6,4 @@
 | **Conflictos presentados**         | Ponderación divida por parte de los integrantes del grupo  |
 | **Tema tratado en la sesión**      | Requisitos funcionales, especificación de criterios de aceptación, diseño de pantallas de la aplicació |
 | **Implicados en la sesión**        | Miembros del equipo (Alejandro Ríos, Juan Camilo Villa, Julian Valencia, Marco Gomez, Santiago Idarraga, Santiago Rodriguez) |
+<img width="1600"  alt="image" src="https://github.com/user-attachments/assets/78be809b-5d43-40a3-b09b-5aff0aed0f24" />
