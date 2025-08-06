@@ -5,7 +5,9 @@
 ## Reuniones
 
 - **Weekly meetings**
-    - [Weekly 0: 2025-07-28](#)    
+    - [Weekly 0: 2025-07-28](#)
+    - [Weekly 1: 2025-07-28](#)
+    - [Weekly 2: 2025-07-28](#)    
 
 - **Retrospective**
     - [Retrospective 1](#)
