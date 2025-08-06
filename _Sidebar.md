@@ -5,7 +5,7 @@
 ## Reuniones
 
 - **Weekly meetings**
-    - [Weekly 0: 2025-07-28](#)
+    - [Weekly 0: 2025-07-28](https://github.com/sidarragac/PrevMora/wiki/Weekly-0)
     - [Weekly 1: 2025-07-28](https://github.com/sidarragac/PrevMora/wiki/Weekly-1)
     - [Weekly 2: 2025-07-28](https://github.com/sidarragac/PrevMora/wiki/Weekly-2)    
 
