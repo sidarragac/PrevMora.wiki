@@ -251,7 +251,7 @@ graph TD
 
 ### 2.2 Exploración de antecedentes
 
-#### TeAseguro
+#### Te Aseguro
 
 - [TeAseguro](https://www.teaseguro.co/)
 
@@ -265,9 +265,24 @@ Este proyecto contiene una base muy solida para nuestro proyecto, por lo que de 
 
 <img width="1400" alt="image" src="https://github.com/user-attachments/assets/cc349e4e-cd5a-4e11-a667-4b43424932f7" />
 
-#### Dinerix
+#### MoonFlow
 
-- [Dinerix](https://www.dinerix.com/)
+- [MoonFlow](https://www.moonflow.ai/es-co/)
+
+Software de cobranzas automatizado con fuerte enfoque en inteligencia artificial y virtualización de gestiones. Centraliza el proceso de cobranza en una sola plataforma, incluyendo segmentación inteligente, flujos automáticos de mensajes y gestión multicanal por WhatsApp, SMS, correo electrónico y llamadas con IA.
+
+
+<img width="1400" alt="image" src="https://github.com/user-attachments/assets/ae401ed0-3230-45f7-a530-3169394de5d2" />
+
+#### Kobro
+
+- [Kobro](https://www.kobro.io/casos-de-uso/cobranza-automatizada)
+
+Kobro es una plataforma mexicana de cobranza automatizada, enfocada en agilizar el seguimiento de cuentas por cobrar mediante envíos automáticos de recordatorios por medios digitales, conciliación automática y vínculos de pago directos para clientes.
+
+<img width="1400" alt="image" src="https://github.com/user-attachments/assets/faf4e4da-10d5-4064-95a0-ab0fc44c5a43" />
+
+
 
 ---
 
