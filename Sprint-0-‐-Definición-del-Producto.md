@@ -257,9 +257,9 @@ graph TD
 ### 3.1 Story Mapping
 <p align="center">
   <a href="">
-    <img src="https://github.com/user-attachments/assets/0d1d6380-221c-4726-885f-1c953ede8230" 
+    <img src="https://github.com/user-attachments/assets/e11c2915-9395-4f63-ae0f-f4b99bfce461" 
          alt="StoryMapping" 
-         width="600">
+         width="1000">
   </a>
 </p>
 
