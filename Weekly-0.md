@@ -1,4 +1,4 @@
-### 2.1 Requisitos Funcionales
+### 2.1 Definición de Requisitos Funcionales
 
 | Sesión                             | Sesión # 1 Fecha: 28/7/2025 |
 |------------------------------------|----------------------------|
