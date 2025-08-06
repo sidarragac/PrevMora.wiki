@@ -411,7 +411,7 @@ Como usuario final, quiero que las solicitudes al sistema respondan en menos de 
 ### 4.4 Diagrama de Clases
 ### 4.5 Diagrama de componentes del sistema
 <img width="1283" alt="DiagramaComponentes" src="https://github.com/user-attachments/assets/7d4baea7-d885-4934-b228-ef0133e0bf5f" />
-### 4.6 Diagrama entidad ralación
+### 4.6 Diagrama entidad relación
 
 <div align="center">
    
