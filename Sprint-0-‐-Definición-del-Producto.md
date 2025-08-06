@@ -412,7 +412,7 @@ Como usuario final, quiero que las solicitudes al sistema respondan en menos de 
 ### 4.5 Diagrama de componentes del sistema
 <img width="1283" alt="DiagramaComponentes" src="https://github.com/user-attachments/assets/7d4baea7-d885-4934-b228-ef0133e0bf5f" />
 
-###4.6 Diagrama entidad relación
+### 4.6 Diagrama entidad relación
 
 <div align="center">
    <img width="1500" alt="PrevMora (1)" src="https://github.com/user-attachments/assets/a762eb33-8631-4bda-831f-939fb867429e" />
