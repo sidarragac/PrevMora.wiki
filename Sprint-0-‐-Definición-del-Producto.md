@@ -409,6 +409,11 @@ Como usuario final, quiero que las solicitudes al sistema respondan en menos de 
 - El sistema debe soportar al menos 100 usuarios simultáneos sin degradación perceptible.
 ### 4.3 Descripción de los componentes
 ### 4.4 Diagrama de Clases
+
+<div align="center"  
+  <img width="2649" alt="Untitled diagram _ Mermaid Chart-2025-08-06-053429" src="https://github.com/user-attachments/assets/b3708974-aa9a-4faf-a4a8-9c912ea9fd67" />
+</div>
+
 ### 4.5 Diagrama de componentes del sistema
 <img width="1283" alt="DiagramaComponentes" src="https://github.com/user-attachments/assets/7d4baea7-d885-4934-b228-ef0133e0bf5f" />
 
