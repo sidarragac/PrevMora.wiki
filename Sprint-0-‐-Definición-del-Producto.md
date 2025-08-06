@@ -158,8 +158,11 @@ graph TD
 
 #### Conceptos Financieros y de Cobranza
 
+* **Crédito**
+  Producto financiero otorgado por la entidad. Aparece al inicio del proceso financiero y su objetivo es financiar al cliente.
+
 * **Promesa de Pago** 
-  Es un compromiso formal en el que una persona o entidad se obliga a pagar una suma de dinero a otra en una fecha acordada o bajo ciertas condiciones. Puede ser verbal o escrita, aunque suele documentarse para mayor validez legal.
+  Compromiso informal asumido por el cliente durante la cobranza. Aparece cuando hay retraso y el gestor contacta al cliente. Su objetivo es intentar recuperar una deuda vencida.
 
 * **Cobro Preventivo**  
   Estrategia enfocada en contactar al cliente antes del vencimiento de la obligación, a través de recordatorios o alertas, para evitar la mora.
