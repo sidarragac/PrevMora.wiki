@@ -15,7 +15,7 @@
 - [4. Diseño de la Arquitectura](#4-diseño-de-la-arquitectura)
   * [4.1 Alcance](#41-alcance)
   * [4.2 Dimensiones del sistema y Requisitos no funcionales](#42-dimensiones-del-sistema-y-requisitos-no-funcionales)
-  * [4.3 Descripción de componentes del sistema](#43-descripción-de-componentes-del-sistema)
+  * [4.3 Descripción de los componentes](#43-descripción-de-los-componentes)
   * [4.4 Diagrama de clases](#44-diagrama-de-clases)
   * [4.5 Diagrama de componentes del sistema](#45-diagrama-de-componentes-del-sistema)
   * [4.6 Diagrama entidad relación](#46-diagrama-entidad-relación)
