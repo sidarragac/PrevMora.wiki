@@ -10,7 +10,7 @@
     - [Weekly 2: 2025-08-03](https://github.com/sidarragac/PrevMora/wiki/Weekly-2)    
 
 - **Retrospective**
-    - [Retrospective 1](#)
+    - [Retrospective 1](https://github.com/sidarragac/PrevMora/wiki/Retrospective-1)
 
 ## Templates
 
