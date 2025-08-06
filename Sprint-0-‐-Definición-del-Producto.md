@@ -284,7 +284,7 @@ graph TD
 
 **Link Backlog:** https://github.com/users/sidarragac/projects/7
 
-### 3.3 Sprint 1
+### 3.3 Sprint 1 Planning
 
 <div align="center">
 
