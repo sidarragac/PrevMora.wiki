@@ -314,8 +314,6 @@ graph TD
 
 ### 4.2 Dimensiones del sistema y Requisitos no funcionales.
 
-
-
 #### Tiempos esperados, usuarios, peticiones y dimensiones del sistema
 
 El sistema está destinado a una entidad de microcréditos que atiende actualmente a 4.000 clientes con créditos activos, ubicados tanto en zonas urbanas como rurales. Actualmente se realizan más de 300 llamadas de cobro diarias por parte de un equipo de 12 gestores de cobranza. A partir de esto, se define que el sistema debe poder manejar:
@@ -407,7 +405,83 @@ Como usuario final, quiero que las solicitudes al sistema respondan en menos de 
 **Criterios de Aceptación**:
 - El tiempo de respuesta promedio en pruebas debe ser ≤ 2 segundos para el 95% de las peticiones.
 - El sistema debe soportar al menos 100 usuarios simultáneos sin degradación perceptible.
+
 ### 4.3 Descripción de los componentes
+
+#### 1. Cliente
+
+##### Web App Frontend
+
+**Descripción**:  
+Portal principal de acceso para gestores, analistas y clientes. Implementado como una aplicación web en NextJS. Incluye los siguientes subcomponentes funcionales:
+
+- **Inicio de Sesión / Registro**: Pantallas para autenticación, registro de nuevos usuarios y validación de credenciales.
+- **Manejo de Créditos**: Visualización, filtrado, edición y análisis de créditos cargados en el sistema.
+- **Manejo de Cartera**: Conciliación y análisis de pagos realizados vs. cartera pendiente.
+- **Manejo de Plan de Pagos y Certificados**: Visualización de planes de pago, generación de reportes, peticiones y funcionalidades analíticas.
+
+**Interfaz principal con el sistema**: Envía peticiones HTTP (http/request) a los microservicios del servidor y recibe respuestas HTTP (http/response).
+
+#### 2. Servidor (Microservicios)
+
+Microservicios desplegables de forma independiente, implementados con FastAPI. Cada uno gestiona un dominio específico del negocio.
+
+##### Microservicio de Notificaciones
+
+**Descripción**: Responsable del envío automático de notificaciones (SMS, email, WhatsApp) según las reglas de negocio (recordatorios preventivos, avisos de mora, confirmaciones de pago).  
+**Interfaz**: Conecta con servicios de mensajería externos (Power Automate, N8N) y con el microservicio de Manejo de Cartera para disparar alertas.
+
+##### Microservicio de Autenticación
+
+**Descripción**: Encargado de la gestión de usuarios, roles y autenticación segura mediante JWT. Procesa el inicio de sesión y la emisión de tokens.  
+**Interfaz**: Integra Clerk como proveedor externo para la autenticación de usuarios y comunica el token generado al frontend.
+
+##### Microservicio de Manejo de Créditos
+
+**Descripción**: Administra la creación, actualización, consulta y eliminación de créditos. Incluye lógica para procesamiento de archivos Excel y clasificación de deudores en riesgo.  
+**Interfaz**: Provee API REST para el frontend y consume servicios de la base de datos principal.
+
+##### Microservicio de Pagos
+
+**Descripción**: Gestiona el procesamiento de pagos digitales, registra el estado de pagos y concilia la información con pasarelas de pago externas.  
+**Interfaz**: Se conecta con la plataforma de cobro (pasarela de pagos) y actualiza información en la base de datos.
+
+##### Microservicio de Manejo de Cartera
+
+**Descripción**: Encargado de consolidar y mantener el estado de la cartera, historiales de pago, promesas de pago y acuerdos de pago. Permite consultar en tiempo real el avance de la cobranza.  
+**Interfaz**: Interactúa con el microservicio de notificaciones para disparar recordatorios y con el microservicio de pagos para actualizar estados.
+
+##### Microservicio de Analítica
+
+**Descripción**: Centraliza el procesamiento de datos para generar reportes, KPIs y dashboards de desempeño de la gestión de cobranza. Implementa algoritmos de segmentación y detección de riesgo.  
+**Interfaz**: Conecta con el frontend para entregar visualizaciones y con la base de datos para obtener la información histórica.
+
+#### 3. Integraciones Externas
+
+Sistemas de terceros que complementan funcionalidades clave.
+
+##### RPA (Power Automate, N8N)
+
+**Descripción**: Servicios de automatización de flujos de trabajo para tareas como envío masivo de notificaciones, generación automática de reportes o integración con otros sistemas internos.  
+**Interfaz**: Reciben eventos desde los microservicios y ejecutan tareas automáticas.
+
+##### Autenticación (Clerk)
+
+**Descripción**: Servicio externo para autenticación y gestión de usuarios (registro/login/password reset) con estándares de seguridad actualizados.  
+**Interfaz**: Provee endpoints de autenticación que consumen tanto el frontend como el microservicio de autenticación.
+
+##### Plataforma de Cobro (Pasarela de Pagos)
+
+**Descripción**: Proveedor externo de servicios de pago que permite la realización de transacciones seguras desde el portal de clientes.  
+**Interfaz**: Consume APIs de la plataforma para registrar pagos y obtener resultados de transacciones.
+
+#### 4. Manejo de Datos
+
+##### Base de Datos Principal
+
+**Descripción**: Repositorio centralizado que almacena la información de créditos, usuarios, cartera, interacciones y registros de pagos implementado en SQL Server.
+**Interfaz**: Consumida por todos los microservicios para lectura/escritura de datos de manera centralizada.
+
 ### 4.4 Diagrama de Clases
 
 <img width="2649" alt="Untitled diagram _ Mermaid Chart-2025-08-06-053429" src="https://github.com/user-attachments/assets/8b775530-b780-4d5b-a81e-fe019e411002" />
