@@ -511,4 +511,7 @@ Sistemas de terceros que complementan funcionalidades clave.
 
 ## 5. Diseño de Interfaces
 ### 5.1 Prototipo
+
+<img width="1067" alt="image" src="https://github.com/user-attachments/assets/afde452d-ee5c-4757-9c95-5fe1bb037382" />
+
 ### 5.2 Prueba de Prototipo
