@@ -265,7 +265,9 @@ Este proyecto contiene una base muy solida para nuestro proyecto, por lo que de 
 
 <img width="1400" alt="image" src="https://github.com/user-attachments/assets/cc349e4e-cd5a-4e11-a667-4b43424932f7" />
 
-URL: 
+#### Dinerix
+
+- [Dinerix](https://www.dinerix.com/)
 
 ---
 
