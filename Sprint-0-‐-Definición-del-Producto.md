@@ -410,8 +410,12 @@ Como usuario final, quiero que las solicitudes al sistema respondan en menos de 
 ### 4.3 Descripción de los componentes
 ### 4.4 Diagrama de Clases
 ### 4.5 Diagrama de componentes del sistema
-<img width="1283" height="1041" alt="DiagramaComponentes" src="https://github.com/user-attachments/assets/7d4baea7-d885-4934-b228-ef0133e0bf5f" />
+<img width="1283" alt="DiagramaComponentes" src="https://github.com/user-attachments/assets/7d4baea7-d885-4934-b228-ef0133e0bf5f" />
 ### 4.6 Diagrama entidad ralación
+
+<div align="center">
+   
+</div>
 
 ## 5. Diseño de Interfaces
 ### 5.1 Prototipo
