@@ -251,18 +251,21 @@ graph TD
 
 ### 2.2 Exploración de antecedentes
 
-URL: https://www.teaseguro.co/
+#### TeAseguro
 
-Pantallas:
+- [TeAseguro](https://www.teaseguro.co/)
+
+Te Aseguro es una plataforma web online, que entre todas sus funcionalidades permite la gestion de cartera semana a semana, permitiendo a los gestores de cartera llevar control absoluto sobre los clientes que van atrasados con los pagos de sus polizas, asimismo poderlos contactar via WhatsApp o correo, desde su implementacion la empresa asegura que un rendimiento del +12% en la gestion de ver quienes son los deudores y agilizar procesos manuales.
+
+Este proyecto contiene una base muy solida para nuestro proyecto, por lo que de base nos basaremos en el, pero con las nuevas features de automatizacion de nuestro proyecto.
+
 <img width="1400" alt="image" src="https://github.com/user-attachments/assets/797e690c-a9ee-4055-b3cd-6df8222c84dd" />
 
 <img width="1400" alt="image" src="https://github.com/user-attachments/assets/1011ab71-d4eb-4ec3-9b9c-eeeccb6a4f0f" />
 
 <img width="1400" alt="image" src="https://github.com/user-attachments/assets/cc349e4e-cd5a-4e11-a667-4b43424932f7" />
 
-Te Aseguro es una plataforma web online, que entre todas sus funcionalidades permite la gestion de cartera semana a semana, permitiendo a los gestores de cartera llevar control absoluto sobre los clientes que van atrasados con los pagos de sus polizas, asimismo poderlos contactar via WhatsApp o correo, desde su implementacion la empresa asegura que un rendimiento del +12% en la gestion de ver quienes son los deudores y agilizar procesos manuales.
-
-Este proyecto contiene una base muy solida para nuestro proyecto, por lo que de base nos basaremos en el, pero con las nuevas features de automatizacion de nuestro proyecto.
+URL: 
 
 ---
 
