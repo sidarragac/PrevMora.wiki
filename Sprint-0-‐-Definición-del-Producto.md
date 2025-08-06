@@ -414,7 +414,7 @@ Como usuario final, quiero que las solicitudes al sistema respondan en menos de 
 ### 4.6 Diagrama entidad relación
 
 <div align="center">
-   
+   <img width="1500" height="1669" alt="PrevMora (1)" src="https://github.com/user-attachments/assets/a762eb33-8631-4bda-831f-939fb867429e" />
 </div>
 
 ## 5. Diseño de Interfaces
