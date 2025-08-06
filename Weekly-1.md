@@ -1,10 +1,9 @@
 ### 2.1 Definición de Requisitos Funcionales
 
-| Sesión                             | Sesión # 2 Fecha: 02/8/2025 |
+| Sesión                             | Sesión # 2 Fecha: 3/8/2025 |
 |------------------------------------|----------------------------|
-| **Descripción técnica usada**      | Entrevista: Nos reunimos con el Product Owner para hacerle preguntas y aclarar dudas respecto a el contexto del problema. |
-| **Registro (Evidencia)**           | Grabación y capturas de la reunión así como el material compartido con nosotros por el Product Owner. |
-| **Conflictos presentados**         | Incertidumbre al no tener órdenes específicas de lo que se quiere en la solución, la dinámica implicaba que nosotros ideáramos un mecanismo para mejorar el proceso manual actual. |
-| **Tema tratado en la sesión**      | Contextualización del proceso a automatizar y mejorar, así como trasfondo del sistema de pagos y registro de la información |
-| **Implicados en la sesión**        | Miembros del equipo (Alejandro Ríos, Juan Camilo Villa, Julian Valencia, Marco Gomez, Santiago Idarraga) |
-
+| **Descripción técnica usada**      | Reunión: Se reúne el equipo de trabajo para hacer una retrospectiva con toda la información que tenemos y empezar a planear detalles del proyecto y comenzar a definir requisitos funcionales. |
+| **Registro (Evidencia)**           | Grabación y capturas de la reunión. |
+| **Conflictos presentados**         | Interpretación de las tareas a presentar en el sprint 0 y planificación en varios aspectos para el desarrollo del proyecto. |
+| **Tema tratado en la sesión**      | Antecedentes de aplicativos similares, posibilidades de arquitectura, posibilidades de tecnologías, asignación de issues, establecimiento de identidad del equipo y proyecto, temas a consultar próximamente. |
+| **Implicados en la sesión**        | Miembros del equipo (Alejandro Ríos, Juan Camilo Villa, Julian Valencia, Marco Gomez, Santiago Idarraga, Santiago Rodriguez) |
