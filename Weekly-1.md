@@ -1,6 +1,6 @@
 ### Definición de Requisitos Funcionales
 
-| Sesión                             | Sesión # 2 Fecha: 3/8/2025 |
+| Sesión                             | Sesión # 2 Fecha: 2/8/2025 |
 |------------------------------------|----------------------------|
 | **Descripción técnica usada**      | Reunión: Se reúne el equipo de trabajo para hacer una retrospectiva con toda la información que tenemos y empezar a planear detalles del proyecto y comenzar a definir requisitos funcionales. |
 | **Registro (Evidencia)**           | Grabación y capturas de la reunión. |
