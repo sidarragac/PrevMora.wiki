@@ -11,8 +11,3 @@
 
 - **Retrospective**
     - [Retrospective 1](https://github.com/sidarragac/PrevMora/wiki/Retrospective-1)
-
-## Templates
-
-- [For weekly meetings](#)
-- [For retrospective meetings](#)
