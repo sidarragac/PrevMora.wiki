@@ -8,7 +8,7 @@
 | **Tema tratado en la sesión**      | Contextualización del proceso a automatizar y mejorar, así como trasfondo del sistema de pagos y registro de la información |
 | **Implicados en la sesión**        | Miembros del equipo (Alejandro Ríos, Juan Camilo Villa, Julian Valencia, Marco Gomez, Santiago Idarraga) |
 
-<img width="1600" height="833" alt="image" src="https://github.com/user-attachments/assets/21382660-8358-42f7-9c9e-3c0e1b7020e8" />
+<img width="1600"  alt="image" src="https://github.com/user-attachments/assets/21382660-8358-42f7-9c9e-3c0e1b7020e8" />
 
 
 
