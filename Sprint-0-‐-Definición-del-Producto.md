@@ -262,6 +262,8 @@ graph TD
   </a>
 </p>
 
+**Link Miro:** https://miro.com/app/board/uXjVJZ64ux8=/?share_link_id=485625247050
+
 ### 3.2 Backlog
 
 <p align="center">
