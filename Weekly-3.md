@@ -1,6 +1,6 @@
 # Weekly Meeting – Resumen y Seguimiento  
 
-## Sesión #5 – Fecha: 18/08/2025  
+## Sesión #4 – Fecha: 11/08/2025  
 
 | **Sesión** | **Detalles** |
 |------------|--------------|
