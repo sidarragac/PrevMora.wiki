@@ -1,6 +1,6 @@
 # Estándares y Herramientas del Proyecto PrevMora
 
-## 📋 Resumen Ejecutivo
+## Resumen Ejecutivo
 
 Este documento consolida toda la implementación de **estándares de nombramiento** y **análisis estático de código** del proyecto PrevMora, una solución de microfinanzas para gestión de cobranza temprana de créditos.
 
