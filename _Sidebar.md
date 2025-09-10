@@ -18,6 +18,7 @@
 
 - **Retrospective**
     - [Retrospective 1](https://github.com/sidarragac/PrevMora/wiki/Retrospective-1)
+    - [Retrospective 2](https://github.com/sidarragac/PrevMora/wiki/Retrospective-2)
 
 ## Docs
 
