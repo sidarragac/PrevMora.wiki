@@ -17,3 +17,4 @@
 ## Docs
 
 - [[Flujo de trabajo Git]]
+- [[Estándares de nombramiento y análisis estático de código]]
