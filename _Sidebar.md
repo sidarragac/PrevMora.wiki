@@ -1,6 +1,7 @@
 ## Entregables
 
 - [**Sprint 0:** Definición del Producto](https://github.com/sidarragac/PrevMora/wiki/Sprint-0-%E2%80%90-Definici%C3%B3n-del-Producto)
+- [**Sprint 1:** MVP Versión 1](https://github.com/sidarragac/PrevMora/wiki/Sprint-1:-Plan-de-Negocio-(Primera-versión))
 
 ## Reuniones
 
