@@ -1,5 +1,3 @@
-# Sprint 1 – Plan de Negocio (Primera versión)
-
 ## Tabla de Contenidos
 
 1. **Resumen Ejecutivo**
@@ -43,11 +41,12 @@ PrevMora es una plataforma web centralizada concebida para optimizar la gestión
 
 El equipo inicial está compuesto por profesionales con experiencia en cobranza, tecnología y atención al cliente.  Los roles clave incluyen:
 
-- **CEO**
-- **Director de Operaciones**
-- **Líder de Ventas**
-- **Desarrollador Principal**
-- **Soporte al Cliente**
+- **Analista / Scrum Master**: Juan Camilo Villa Correa  
+- **Jefe de Producto / Diseñador de Producto**: Marco Gómez Patiño  
+- **Arquitecto**: Santiago Idárraga Ceballos  
+- **DevOps**: Julian Estiven Valencia Bolaños  
+- **Líder de Programación**: Alejandro Ríos Muñoz  
+- **Tester**: Santiago Rodriguez Mojica  
 
 Se promueve una cultura de transparencia, colaboración y enfoque en resultados.  A medida que el proyecto crezca, se incorporarán especialistas en marketing, ventas y desarrollo de producto.
 
@@ -186,7 +185,3 @@ La plataforma se encuentra en **fase de crecimiento** gracias a la creciente dem
 - **Humanos**: equipo multidisciplinario (dirección, operaciones, ventas, desarrollo y soporte); crecimiento progresivo con especialistas en marketing y producto.
 - **Tecnológicos**: infraestructura en la nube, pasarelas de pago, software de CRM/cobranza y herramientas de analítica en tiempo real.
 - **Legales y de cumplimiento**: asesoría legal, políticas de protección de datos y registro de propiedad intelectual.
-
----
-
-Este documento está alineado con el esquema de Plan de Negocio solicitado para el Sprint 1.  Para mayor referencia, el contenido se basa en la información del Plan de Negocio de PrevMora y se presenta con una estructura de wiki que facilita la navegación.
