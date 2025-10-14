@@ -1,5 +1,3 @@
-# Sprint 2 – PrevMora
-
 ## Tabla de Contenidos
 1. [Estrategia de Marketing y Ventas](#1-estrategia-de-marketing-y-ventas)  
 2. [Finanzas](#2-finanzas)  
