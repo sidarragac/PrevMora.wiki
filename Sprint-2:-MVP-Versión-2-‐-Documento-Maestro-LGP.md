@@ -179,7 +179,7 @@ El modelo se mantiene rentable con un crecimiento del 10-15 % mensual en número
 Durante la review con el cliente se expondrá:
 
 1. **Sprint Goal:** Implementación de funcionalidades críticas (carga de créditos, filtros, notificaciones automáticas).
-2. **Avances técnicos:** despliegue en entorno de pruebas, integración con Clerk y pasarela de pagos mock.
+2. **Avances técnicos:** despliegue en entorno de pruebas, integración con Clerk y carga de Excel con datos.
 3. **Demostración funcional:** recorrido en vivo de la plataforma.
 4. **Pendientes / Deudas:** integración definitiva de analítica y pruebas de rendimiento.
 5. **Próximos pasos:** ejecución de pruebas de usabilidad (Sprint 3) y preparación del lanzamiento piloto.
