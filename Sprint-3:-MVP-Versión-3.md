@@ -14,7 +14,7 @@ Durante las fases iniciales (Sprints 0, 1 y 2) se identificaron los principales 
 
 | Tipo de Riesgo | Descripción | Probabilidad | Impacto | Estrategia de Mitigación |
 |----------------|-------------|---------------|----------|---------------------------|
-| **Técnico** | Integraciones con plataformas externas (Clerk, pasarela de pagos, N8N) pueden fallar o cambiar sus APIs. | Media | Alta | Uso de entornos de staging, pruebas E2E y documentación actualizada de cada integración. |
+| **Técnico** | Integraciones con plataformas externas (Clerk, pasarela de pagos, Make) pueden fallar o cambiar sus APIs. | Media | Alta | Uso de entornos de staging, pruebas E2E y documentación actualizada de cada integración. |
 | **Operativo** | Retrasos en el desarrollo por tareas dependientes o conflictos en versiones del código. | Alta | Media | Aplicación estricta del flujo Git y CI/CD en GitHub Actions. Revisión de sprint diario y control de merges. |
 | **Financiero** | Riesgo de insuficiencia de fondos antes de alcanzar el punto de equilibrio (proyectado al mes 6). | Media | Alta | Monitoreo mensual del flujo de caja y priorización de funcionalidades críticas de ingreso (suscripciones, pasarelas). |
 | **De seguridad y cumplimiento** | Vulnerabilidad en manejo de datos personales o filtraciones de información de clientes. | Baja | Alta | Implementación de cifrado, tokens JWT, control de roles y auditoría de accesos. Cumplimiento de la Ley 1581 de Protección de Datos. |
