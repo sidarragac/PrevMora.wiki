@@ -172,6 +172,43 @@ El modelo se mantiene rentable con un crecimiento del 10-15 % mensual en número
 - Umbral mínimo de cobertura: **80 %**.
 - Reportes automáticos y bloqueo de merges si fallan las pruebas.
 
+### 5.1 Plan de Linting (Planeación) — Documento de Intención (alto nivel)
+
+> **Propósito:** establecer, antes de su implementación, una política común de **análisis estático** para backend (Python) y frontend (TS/JS) que mejore calidad, coherencia de estilo y mantenibilidad, sin frenar el ritmo del equipo en la fase inicial.
+
+#### 1) Alcance
+- **Backend:** revisión automática de estilo, orden de imports y calidad básica del código Python.  
+- **Frontend:** revisión automática de buenas prácticas y patrones comunes en TypeScript/JavaScript.  
+
+#### 2) Objetivos
+- **Calidad y consistencia:** reducir diffs de estilo y errores triviales antes de revisión humana.
+- **Visibilidad continua:** generar resúmenes claros y artefactos de logs para auditoría y seguimiento.
+- **Adopción gradual:** iniciar en modo **no bloqueante** (advisory) y evolucionar hacia políticas más estrictas.
+
+#### 3) Criterios de éxito (fase inicial)
+- Los pipelines corren automáticamente y **publican un resumen** legible por cada ejecución.
+- Los hallazgos (errores/alertas) **se discuten en PR** y se planifica su remediación por sprint.
+- Los PRs comienzan a llegar **con menos ruido de estilo** (autoformato donde aplique).
+
+#### 4) Política operativa (inicial)
+- **Autoformato en backend** únicamente en *push* para mantener PRs limpios.
+- **Frontend** con reglas **moderadas** para evitar fricción al inicio.
+
+#### 5) Roles y responsabilidades
+- **Dev líder por módulo:** revisa resultados del lint en su área, prioriza correcciones y registra excepciones justificadas.
+- **Revisor(a) de PR:** verifica que no se introduzcan regresiones de estilo y que se atiendan los hallazgos relevantes.
+
+#### 6) Métricas de seguimiento
+- **Tendencia de hallazgos** por sprint (debe decrecer).
+- **Tiempo de revisión de PR** (debe mejorar al reducir ruido de estilo).
+- **% PR sin hallazgos críticos** (objetivo: tendencia al alza).
+
+#### 7) Entregables esperados
+- **Resumen por ejecución** en CI con conteos y enlaces a logs.  
+- **Workflows en github ya ejecutados**
+
+> **Decisión de avance:** con esta planeación, el equipo procede a implementar los pipelines de linting para backend y frontend en modo **advisory**, con un hito de revisión en sprints para acordar el primer nivel de endurecimiento.
+
 ---
 
 ## 6. Sustentación
@@ -187,4 +224,4 @@ Durante la review con el cliente se expondrá:
 ---
 **Equipo:**  
 Juan Camilo Villa · Marco Gómez · Santiago Idárraga · Alejandro Ríos · Julian Valencia · Santiago Rodríguez  
-**Repositorio:** [GitHub PrevMora](https://github.com/users/sidarragac/projects/7)
+**Repositorio:** https://github.com/users/sidarragac/projects/7
