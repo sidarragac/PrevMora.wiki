@@ -36,7 +36,7 @@ Durante las fases iniciales (Sprints 0, 1 y 2) se identificaron los principales 
 ### 2.1 Viabilidad Técnica
 El proyecto ha demostrado **viabilidad técnica sólida**:
 - Arquitectura basada en **microservicios FastAPI** y **NextJS** permite modularidad y escalabilidad.  
-- Integraciones externas (Clerk, Power Automate, pasarelas de pago) ya validadas en entornos de prueba.  
+- Integraciones externas (Clerk, Make, pasarelas de pago) ya validadas en entornos de prueba.  
 - Cobertura de pruebas >80 % mediante *pytest* y *Playwright*, con integración continua en GitHub Actions.  
 - Infraestructura en la nube con capacidad de escalar según demanda (rendimiento ≤2 s por petición en 95 % de los casos).  
 
