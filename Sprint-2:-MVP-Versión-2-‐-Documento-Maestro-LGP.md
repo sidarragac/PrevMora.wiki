@@ -157,20 +157,10 @@ El modelo se mantiene rentable con un crecimiento del 10-15 % mensual en número
 
 ## 5. Pruebas Automáticas de Software
 
-| Funcionalidad | Tipo de Prueba | Justificación |
-|----------------|----------------|----------------|
-| Autenticación de usuarios | Unitarias | Verificar seguridad y validez de tokens JWT. |
-| Carga de créditos (Excel → DB) | Integración | Validar flujo completo de lectura, procesamiento y almacenamiento. |
-| Envío de notificaciones | E2E | Simular eventos programados y envío multicanal. |
-| API de gestión de cartera | Unitarias + Integración | Garantizar consistencia y trazabilidad de datos. |
-| Dashboards y analítica | Golden Tests | Asegurar consistencia en cálculos de métricas y visualización. |
-| Flujo de pagos | E2E + Performance | Validar la integración con pasarela y tiempos de respuesta. |
-
 **Estrategia técnica:**
 - Ejecución automática en cada PR mediante GitHub Actions.
 - Uso de **pytest**, **Playwright** y **coverage.py**.
-- Umbral mínimo de cobertura: **80 %**.
-- Reportes automáticos y bloqueo de merges si fallan las pruebas.
+- Reportes automáticos.
 
 ### 5.1 Plan de Linting (Planeación) — Documento de Intención (alto nivel)
 
