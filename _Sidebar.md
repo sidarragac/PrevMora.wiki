@@ -17,6 +17,14 @@
     - [Weekly 6: 2025-09-01](https://github.com/sidarragac/PrevMora/wiki/Weekly-6)
     - [Weekly 7: 2025-09-04](https://github.com/sidarragac/PrevMora/wiki/Weekly-7)
     - [Weekly 8: 2025-09-08](https://github.com/sidarragac/PrevMora/wiki/Weekly-8)
+    - [Weekly 10: 2025-09-08](#)
+    - [Weekly 11: 2025-09-08](#)
+    - [Weekly 13: 2025-09-08](#)
+    - [Weekly 14: 2025-09-08](#)
+    - [Weekly 15: 2025-09-08](#)
+    - [Weekly 16: 2025-09-08](#)
+    
+ 
 
 - **Retrospective**
     - [Retrospective 1](https://github.com/sidarragac/PrevMora/wiki/Retrospective-1)
