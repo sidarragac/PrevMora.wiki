@@ -34,4 +34,4 @@
 
 - [[Flujo de trabajo Git]]
 - [[Estándares de nombramiento y análisis estático de código]]
-- [Deplou](https://github.com/sidarragac/PrevMora/wiki/Deploy-Process)
+- [Deploy](https://github.com/sidarragac/PrevMora/wiki/Deploy-Process)
