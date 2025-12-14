@@ -536,8 +536,6 @@ Sistemas de terceros que complementan funcionalidades clave.
   <img width="1078" alt="image" src="https://github.com/user-attachments/assets/e9583e80-847f-47b6-9c12-d51cb657e6f1" />
 </div>
 
-[Prototipo en Figma](https://www.figma.com/design/tzLLBOGCUILXMitu8xCFvF/Untitled?node-id=0-1&t=uQh1g6AwsJ7x5Rz5-1)
-
 ### 5.2 Prueba de Prototipo
 
 | Nombre del Test                         | Descripción de la Prueba                                                                                                                                   | Objetivo del Test                                                                                   | Perfil de Usuario Simulado              |
