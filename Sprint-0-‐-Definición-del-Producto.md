@@ -261,10 +261,6 @@ Este proyecto contiene una base muy solida para nuestro proyecto, por lo que de 
 
 <img width="1400" alt="image" src="https://github.com/user-attachments/assets/797e690c-a9ee-4055-b3cd-6df8222c84dd" />
 
-<img width="1400" alt="image" src="https://github.com/user-attachments/assets/1011ab71-d4eb-4ec3-9b9c-eeeccb6a4f0f" />
-
-<img width="1400" alt="image" src="https://github.com/user-attachments/assets/cc349e4e-cd5a-4e11-a667-4b43424932f7" />
-
 #### MoonFlow
 
 - [MoonFlow](https://www.moonflow.ai/es-co/)
