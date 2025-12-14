@@ -533,7 +533,6 @@ Sistemas de terceros que complementan funcionalidades clave.
   <img width="1064" alt="image" src="https://github.com/user-attachments/assets/ef844042-04a1-49ce-8b2e-9cc1ac709150" />
   <img width="1062" alt="image" src="https://github.com/user-attachments/assets/be132b19-6455-4b7f-8faa-3c7ce9439811" />
   <img width="1066" alt="image" src="https://github.com/user-attachments/assets/fab63323-9ab4-4dba-abc1-e4b95d83d3d9" />
-  <img width="1078" alt="image" src="https://github.com/user-attachments/assets/e9583e80-847f-47b6-9c12-d51cb657e6f1" />
 </div>
 
 ### 5.2 Prueba de Prototipo
